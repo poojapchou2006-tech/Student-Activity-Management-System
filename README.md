@@ -16,3 +16,28 @@ To Develop a Student Activity Management System that allows students to particip
 | Administrator | Manages users, events and system activities. |
 | Club Coordinator | Manages cultural and sports activities and participants. |
 
+## 2.User Stories
+
+### Student - User Stories
+
+### US-01: View Events
+As a Student, I want to view upcoming events, so that I can know about available activities.
+
+### US-02: Register for Events
+As a Student, I want to register for events, so that I can participate in activities.
+
+### US-03: View Event Details
+As a Student, I want to view event details, so that I can know the date, time and venue.
+
+### US-04: Cancel Registration
+As a Student, I want to cancel my event registration, so that I can withdraw if I am unavailable.
+
+### US-05: View Participation History
+As a Student, I want to view my participation history, so that I can track my activities.
+
+### US-06: Receive Notifications
+As a Student, I want to receive event notifications, so that I do not miss important updates.
+
+
+
+
