@@ -120,27 +120,34 @@ As a Club Coordinator, I want to view activity reports, so that I can evaluate e
 
 
 ## 3.Acceptance Criteria
-US-01: View Events
+
+
+### US-01: View Events
 - Given the student is logged in.
 - When the student opens the events section.
 - Then all upcoming events should be displayed.
-US-02: Register for Events
+
+### US-02: Register for Events
 - Given the student is logged in and the event is open for registration.
 - When the student clicks on the register button.
 - Then the student should be registered successfully.
-US-03: View Event Details
+
+### US-03: View Event Details
 - Given the student is logged in.
 - When the student selects an event.
 - Then the event date, time and venue should be displayed.
-US-04: Cancel Registration
+
+### US-04: Cancel Registration
 - Given the student is registered for an event.
 - When the student clicks on the cancel registration option.
 - Then the event registration should be cancelled successfully.
-US-05: View Participation History
+
+### US-05: View Participation History
 - Given the student is logged in.
 - When the student opens the participation history section.
 - Then the student's previous event participation records should be displayed.
-US-06: Receive Notifications
+
+### US-06: Receive Notifications
 - Given the student is registered for an event.
 - When any event update is made.
 - Then the student should receive a notification about the update.
