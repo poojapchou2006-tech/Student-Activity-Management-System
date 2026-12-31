@@ -151,3 +151,26 @@ As a Club Coordinator, I want to view activity reports, so that I can evaluate e
 - Given the student is registered for an event.
 - When any event update is made.
 - Then the student should receive a notification about the update.
+
+
+## 4. Definition of Ready (DoR)
+
+A user story is Ready when:
+- [ ] User story description is clear and understandable.
+- [ ] Acceptance criteria are properly defined.
+- [ ] Stakeholder is identified.
+- [ ] Business value is understood.
+- [ ] Dependencies are identified.
+- [ ] User story is estimated by the development team.
+
+
+## 5. Definition of Done (DoD)
+
+A user story is Done when:
+- [ ] Implementation of the user story is completed.
+- [ ] Code is reviewed by the team.
+- [ ] All acceptance criteria are satisfied.
+- [ ] Unit testing is completed successfully.
+- [ ] No critical bugs remain.
+- [ ] Documentation is updated.
+- [ ] Feature is deployed to the test environment.
